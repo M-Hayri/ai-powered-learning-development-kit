@@ -1,0 +1,18 @@
+flowchart LR
+    subgraph IDE[IDE / Claude Code]
+        C[CLAUDE.md: @AGENTS.md]
+    end
+    subgraph Studio[Stüdyo dosyaları]
+        A[AGENTS.md]
+        S[STATE.md]
+        E[EXPERIENCE.md]
+        P[profiles/]
+        R[roles/]
+        V[vault/]
+    end
+    C --> A
+    A --> R
+    A --> P
+    R --> S
+    R --> E
+    R --> V

@@ -1,0 +1,13 @@
+flowchart TD
+    A[Kullanıcı isteği] --> B[Orkestratör: STATE.md ve profili okur]
+    B --> C{İstek net mi?}
+    C -- Hayır --> D[Kullanıcıya soru sorar]
+    D --> C
+    C -- Evet --> E[Kısa plan sunar]
+    E --> F{Kullanıcı onayı}
+    F -- Hayır --> D
+    F -- Evet --> G[Mürebbi: birlikte öğrenme ve yönlendirme]
+    G --> H[Skill Üretici / Skill Geliştirici / Vezirler]
+    H --> I[Sonuç özeti kullanıcıya]
+    I --> J[STATE.md güncellenir]
+    J --> K[EXPERIENCE.md ve vault kayıtları]

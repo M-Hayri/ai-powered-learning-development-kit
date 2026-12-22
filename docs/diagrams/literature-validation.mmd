@@ -1,0 +1,13 @@
+flowchart TD
+    A[Literatür iddiası] --> B{Kaynak var mı?}
+    B -- Hayır --> X[Durum: doğrulanmadı]
+    B -- Evet --> C[Kaynağa doğrudan eriş]
+    C --> D{Kaynak iddiayı destekliyor mu?}
+    D -- Hayır --> X
+    D -- Kısmen --> E[Durum: kısmen doğrulandı]
+    D -- Evet --> F{Kaynak güvenilir ve güncel mi?}
+    F -- Hayır --> E
+    F -- Evet --> G[Durum: doğrulandı]
+    E --> H[Vault kartı: notlarla]
+    G --> H
+    X --> H
